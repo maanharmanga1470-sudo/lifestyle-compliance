@@ -1,0 +1,8 @@
+{
+  "name": "Copy of VitalPath: Chronic Care Companion",
+  "description": "An intelligent healthcare companion designed for chronic disease management, featuring AI-driven habit tracking, real-time voice consultations via Gemini Live, and personalized educational resources.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
